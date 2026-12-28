@@ -1,0 +1,39 @@
+{
+    "name": "New Controls",
+    "maps": [
+        {
+            "name": "Flight",
+            "id": "d2402e6a-6570-480c-9caa-01e4cfe06e47",
+            "actions": [
+                { "name": "Throttle", "type": "Value", "id": "8f06a9df-09c8-47da-9f8a-7d74d0df31bd", "expectedControlType": "Axis", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "Pitch", "type": "Value", "id": "a642d199-6be2-4f6a-a758-e71dd72ebcd1", "expectedControlType": "Axis", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "Turn", "type": "Value", "id": "238524e1-870f-4f07-93d7-b020eeb79c0a", "expectedControlType": "Axis", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "Engine", "type": "Button", "id": "226ebafb-4456-4db9-b0a9-0310b1642125", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Airbrake", "type": "Button", "id": "f3d0e0c5-af25-4283-9b02-75565d07e1a3", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Afterburner", "type": "Button", "id": "2093f667-75d9-4d93-9e95-67a880dbd6fe", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "MousePitch", "type": "Value", "id": "a3e3fc8d-a65e-4a8d-8f16-4d9e4dd0f847", "expectedControlType": "Axis", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "MouseTurn", "type": "Value", "id": "ea5fcb14-91bc-44e7-a3ad-ecbf318aaf47", "expectedControlType": "Axis", "processors": "", "interactions": "", "initialStateCheck": true }
+            ],
+            "bindings": [
+                { "name": "W S", "id": "fe366f6f-8f29-4bcc-b7dd-162ef23c7b80", "path": "1DAxis", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Throttle", "isComposite": true, "isPartOfComposite": false },
+                { "name": "negative", "id": "290bd5c3-031c-4823-bd57-7e5decb4c4a4", "path": "<Keyboard>/s", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Throttle", "isComposite": false, "isPartOfComposite": true },
+                { "name": "positive", "id": "596b398f-e5f9-49ba-a553-b3cbe8f7ad72", "path": "<Keyboard>/w", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Throttle", "isComposite": false, "isPartOfComposite": true },
+                { "name": "arrows", "id": "c4c33b53-9571-4a4e-95b8-99231b252a62", "path": "1DAxis", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Pitch", "isComposite": true, "isPartOfComposite": false },
+                { "name": "negative", "id": "82913e3f-dc61-41c3-99d3-d35b6a7e32ef", "path": "<Keyboard>/downArrow", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Pitch", "isComposite": false, "isPartOfComposite": true },
+                { "name": "positive", "id": "c629fae8-c9b5-464c-9cc2-9e1e5ee8f671", "path": "<Keyboard>/upArrow", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Pitch", "isComposite": false, "isPartOfComposite": true },
+                { "name": "A D", "id": "4d0d45f3-c5f3-4459-aadd-29da5ad8715d", "path": "1DAxis", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Turn", "isComposite": true, "isPartOfComposite": false },
+                { "name": "negative", "id": "f608cf93-b6f4-4622-b77f-7c2d5ea0bafb", "path": "<Keyboard>/a", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Turn", "isComposite": false, "isPartOfComposite": true },
+                { "name": "positive", "id": "d79920e4-c6df-4bf5-b313-144a345afc33", "path": "<Keyboard>/d", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Turn", "isComposite": false, "isPartOfComposite": true },
+                { "name": "engine", "id": "7277e793-fc3c-4bb3-a20a-cc0cfab2a1d0", "path": "<Keyboard>/e", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Engine", "isComposite": false, "isPartOfComposite": false },
+                { "name": "airbrake", "id": "ed5e6034-6604-4056-bd27-0eeefdf087f8", "path": "<Keyboard>/space", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Airbrake", "isComposite": false, "isPartOfComposite": false },
+                { "name": "afterburner", "id": "cecbf684-1edc-44c9-aead-621d3aed625a", "path": "<Keyboard>/leftShift", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "Afterburner", "isComposite": false, "isPartOfComposite": false },
+                { "name": "mouse vertical pitch", "id": "75caa255-406d-482d-a90a-65b730b6ca9e", "path": "<Mouse>/delta/y", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "MousePitch", "isComposite": false, "isPartOfComposite": false },
+                { "name": "mouse horizontal turn", "id": "b46bf4a4-e5c5-4f23-9813-4a6cbd4ad138", "path": "<Mouse>/delta/x", "interactions": "", "processors": "", "groups": "KeyboardMouse", "action": "MouseTurn", "isComposite": false, "isPartOfComposite": false }
+            ]
+        }
+    ],
+    "controlSchemes": [
+        { "name": "KeyboardMouse", "bindingGroup": "KeyboardMouse", "devices": [ { "devicePath": "<Keyboard>", "isOptional": false, "isOr": false }, { "devicePath": "<Mouse>", "isOptional": true, "isOr": false } ] },
+        { "name": "Touch", "bindingGroup": "Touch", "devices": [ { "devicePath": "<Touchscreen>", "isOptional": false, "isOr": false } ] }
+    ]
+}

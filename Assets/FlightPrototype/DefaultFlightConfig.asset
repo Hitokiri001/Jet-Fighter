@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c05ab97a6432f78ebcc30ec21119c2d, type: 3}
+  m_Name: DefaultFlightConfig
+  m_EditorClassIdentifier: 
+  maxSpeed: 180
+  maximumAltitude: 1000
+  maximumHealth: 100
+  thrustAcceleration: 42
+  throttleChangeRate: 0.45
+  drag: 0.012
+  airbrakeDragMultiplier: 3
+  afterburnerMultiplier: 1.5
+  sonicBoomSpeedMultiplier: 2
+  sonicBoomDuration: 4
+  sonicBoomRecoveryDuration: 2.5
+  sonicBoomCooldown: 8
+  liftAcceleration: 18
+  stallSpeed: 28
+  pitchRate: 75
+  maximumPitchAngle: 35
+  pitchLevelRate: 18
+  mousePitchDegreesPerPixel: 0.15
+  mousePitchReleaseDelay: 0.35
+  mouseTurnDegreesPerPixel: 0.15
+  mouseTurnReleaseDelay: 0.25
+  rollRate: 110
+  yawRate: 35
+  controlSmoothing: 5
+  angularDamping: 2
+  altitudeLimitStrength: 12
+  chaseOffset: {x: 0, y: 4, z: -12}
+  cameraDamping: 0.7
+  cameraLookAhead: 20
