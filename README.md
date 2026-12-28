@@ -4,6 +4,15 @@ A Unity flight prototype set above a streamed Manhattan inspired city and mounta
 
 [Watch the gameplay video](https://youtu.be/pP5JwfgWR5g)
 
+## Scene screenshots
+
+These views were rendered from the Unity scene with the city chunks loaded.
+
+<img src="docs/screenshots/04-aircraft-on-deck.jpg" alt="Aircraft on the launch deck" width="48%">
+<img src="docs/screenshots/02-skyline.jpg" alt="City skyline and mountain backdrop" width="48%">
+<img src="docs/screenshots/01-city-overview.jpg" alt="Overview of the city and surrounding terrain" width="48%">
+<img src="docs/screenshots/05-tower-detail.jpg" alt="High rise buildings seen from above" width="48%">
+
 ## Features
 
 - Flight controls with throttle, pitch, turns, banking, and automatic leveling.
